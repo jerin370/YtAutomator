@@ -6,12 +6,16 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "automate": "node scripts/automate.js"
   },
   "dependencies": {
     "react": "^19.2.0",
     "@google/genai": "^1.28.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "googleapis": "^144.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
